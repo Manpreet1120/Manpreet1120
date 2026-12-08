@@ -17,45 +17,51 @@
 
 ## 🚀 About Me
 
-My journey into data analytics started with a simple curiosity: **what can data tell us beyond the numbers?**
+Every application has a part you never see: the logic, the database and the APIs that make it work. That's the part I want to build.
+I'm developing my skills in **Python, SQL, HTML and CSS** through practical projects, and I approach each problem the way I approach chess: understand the position, plan a few steps ahead, then make the move that holds up.
 
-With an MBA in Business Analytics, I learned to look at data not just as numbers, but as a way to understand business problems and support better decisions. I applied this perspective through my experience in marketing at UAS International and later at Ujjivan Small Finance Bank, where I worked with customer information, operational data, reporting, and KPIs.
-
-I then took a career break to prepare for the UPSC Civil Services Examination, an experience that strengthened my research, analytical thinking, and ability to turn complex information into clear conclusions.
-
-Today, I’m focused on building my career in data analytics through hands-on projects using **SQL, Excel, Power BI, and Python** — turning raw data into meaningful insights that support informed business decisions.
-
-Outside of analytics, I enjoy **reading and playing chess**, which keep me curious and strengthen my problem-solving mindset.
+Looking for an entry-level backend role where I can contribute from day one and grow fast.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
       
 ## 🔭 What I'm Currently Working On 
 
-- Applying for Business Analyst / Analytics Associate roles, building on my MBA in Business Analytics
-- Expanding my portfolio with independent SQL, Python, and Power BI projects
+**Front of the house:** practising HTML and CSS by building and styling real pages
+**Back of the house:** learning Python and SQL to power them with data and logic
+**Goal:** connect both sides into a small full project, then specialise in backend
 
 ## 🌱 Currently Learning
 
-- Advanced SQL (window functions, query optimization)
-- Power BI DAX and data modelling techniques
-
+**Front end basics:** HTML and CSS, from page structure to responsive design
+**Databases:** advanced SQL, query optimization and database design
+**Backend with Python:** functions, OOP and building simple APIs
 
 ## 🛠️ Technical Skillset
 
-<!-- This section uses Shields.io badges. You can customize them or create your own!-->
-
-#### Data Analysis & Visualization
-<p>   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"></p>
-
-#### Programming & Automation
-
+#### Backend & Databases
 <p>
- <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> 
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white">
-  <!-- <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"> -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
 </p>
 
+#### Web Fundamentals
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+#### Data Analysis & Visualization
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel">
+</p>
+
+#### Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
