@@ -29,17 +29,6 @@ Looking for an entry-level backend role where I can contribute from day one and 
 - **Databases:** advanced SQL, query optimization and database design
 - **Python for backend:** functions, OOP and how APIs work
 
-## 📂 Featured Projects
-
-| Project | Description | Tools |
-| ------- | ----------- | ----- |
-| [HTML Learning Notes](https://github.com/Manpreet1120/html-learning-notes) | Notes and practice pages on HTML basics, attributes and lists | HTML, CSS |
-| [Customer Churn Analysis](https://github.com/Manpreet1120/Customer-Churn-Analysis) | Analysis of customer churn | Python, Jupyter |
-| [Blinkit Sales Analysis](https://github.com/Manpreet1120/Blinkit-Sales-Analysis) | Analysis of sales performance | Python, Jupyter |
-| [Coffee Sales Dashboard](https://github.com/Manpreet1120/Coffee-Sales-Dashboard) | Sales dashboard for coffee data | Dashboard |
-| [Pizza Sales](https://github.com/Manpreet1120/Pizza-Sales) | Sales analysis of pizza orders | Data analysis |
-| [Bike Sales Analysis](https://github.com/Manpreet1120/Bike-Sales-Analysis) | Analysis of bike sales | Data analysis |
-
 ## 🛠️ Technical Skillset
 
 #### Backend & Databases
